@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://taro-zazerkalie.ru/sitemap.xml

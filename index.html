@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="Наталья Вакутина — таролог и практический психолог, 7 лет практики. Отношения, работа, деньги, важные решения: разберём Вашу ситуацию на картах Таро. Онлайн, конфиденциально.">
+<meta property="og:title" content="Таро-Зазеркалье — Наталья Вакутина · таролог и практический психолог">
+<meta property="og:description" content="Наталья Вакутина — таролог и практический психолог, 7 лет практики. Отношения, работа, деньги, важные решения: разберём Вашу ситуацию на картах Таро. Онлайн, конфиденциально.">
+<meta property="og:image" content="https://taro-zazerkalie.ru/hero-zerkalo.jpg">
+<meta property="og:type" content="website">
+<title>Таро-Зазеркалье — Наталья Вакутина · таролог и практический психолог</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#171226;--bg2:#211a36;--card:#2a2242;--ink:#f4efe6;--muted:#b9aed0;--gold:#d9b46a;--gold-d:#c29a4c;--line:rgba(217,180,106,.25)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Manrope',system-ui,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
+a{color:inherit;text-decoration:none}
+.w{max-width:1080px;margin:0 auto;padding:0 20px}
+.demo{background:#0d0a17;color:#e8dfc9;font-size:13px;text-align:center;padding:8px 16px}
+header.top{border-bottom:1px solid var(--line);position:sticky;top:0;background:rgba(23,18,38,.92);backdrop-filter:blur(8px);z-index:5}
+header.top .w{display:flex;justify-content:space-between;align-items:center;height:64px;gap:12px}
+.logo{display:flex;align-items:center;gap:10px;font-family:'Playfair Display',Georgia,serif;font-weight:700;font-size:19px}
+.logo i{width:36px;height:36px;border-radius:50%;border:1.5px solid var(--gold);display:grid;place-items:center;color:var(--gold);font-style:normal;font-size:18px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-weight:700;padding:15px 24px;border-radius:999px;border:0;cursor:pointer;font-size:16px;font-family:inherit}
+.btn-gold{background:var(--gold);color:#1b1428}.btn-gold:hover{background:var(--gold-d)}
+.btn-line{border:1.5px solid var(--line);color:var(--ink);background:transparent}
+.hero{padding:64px 0 72px;background:radial-gradient(ellipse at 80% 20%,rgba(217,180,106,.14),transparent 55%),radial-gradient(ellipse at 10% 90%,rgba(140,100,220,.18),transparent 50%)}
+.hero .w{display:grid;grid-template-columns:1.15fr .85fr;gap:44px;align-items:center}
+.k{color:var(--gold);font-weight:800;font-size:13px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:14px}
+h1,h2,h3{font-family:'Playfair Display',Georgia,serif;font-weight:700}
+h1{font-size:clamp(34px,5.4vw,56px);line-height:1.08;margin-bottom:18px}
+h1 em{font-style:italic;color:var(--gold)}
+.hero p{font-size:18px;color:var(--muted);margin-bottom:22px;max-width:540px}
+.pts{list-style:none;display:grid;gap:10px;margin-bottom:28px;font-weight:600}
+.pts li:before{content:"✦";color:var(--gold);margin-right:10px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.cards{position:relative;height:380px;max-width:100%}
+.tc{position:absolute;width:170px;height:290px;border-radius:16px;background:linear-gradient(160deg,#2f2550,#1c1530);border:1.5px solid var(--gold);box-shadow:0 30px 60px -25px rgba(0,0,0,.7);display:grid;place-items:center}
+.tc svg{width:120px;height:220px}
+.tc:nth-child(1){left:8%;top:40px;transform:rotate(-12deg)}
+.tc:nth-child(2){left:32%;top:0;z-index:2}
+.tc:nth-child(3){left:56%;top:40px;transform:rotate(12deg)}
+section{padding:68px 0}
+h2{font-size:clamp(28px,3.8vw,40px);margin-bottom:28px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.s{border:1px solid var(--line);border-radius:20px;padding:26px;background:var(--card)}
+.s .ic{font-size:28px;margin-bottom:10px}
+.s h3{font-size:21px;margin-bottom:6px}
+.s p{color:var(--muted);font-size:15px;margin-bottom:14px}
+.s .pr{font-weight:800;color:var(--gold);font-size:18px}
+.steps{background:var(--bg2)}
+.note{margin-top:22px;padding:16px 20px;border:1px dashed var(--line);border-radius:16px;color:var(--ink);font-weight:600;background:rgba(217,180,106,.06)}
+.st{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.st div{border:1px solid var(--line);border-radius:20px;padding:26px}
+.st b{display:grid;place-items:center;width:42px;height:42px;border-radius:50%;border:1.5px solid var(--gold);color:var(--gold);margin-bottom:12px;font-family:'Playfair Display',serif;font-size:20px}
+.st h3{font-size:20px;margin-bottom:6px}.st p{color:var(--muted)}
+.about{display:grid;grid-template-columns:.8fr 1.2fr;gap:36px;align-items:center}
+.ava{aspect-ratio:1;max-width:320px;width:100%;border-radius:50%;background:radial-gradient(circle at 35% 30%,#4a3a78,#1c1530 70%);border:1.5px solid var(--gold);display:grid;place-items:center;font-family:'Playfair Display',serif;font-size:72px;color:var(--gold);margin:0 auto}
+.about p{color:var(--muted);font-size:17px;margin-bottom:14px}
+.stats{display:flex;gap:28px;margin-top:10px;flex-wrap:wrap}
+.stats div{font-size:13px;color:var(--muted)}.stats strong{display:block;font-size:26px;color:var(--ink);font-family:'Playfair Display',serif}
+.book{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:start}
+form{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:26px;display:grid;gap:14px}
+label{font-weight:700;font-size:14px;display:grid;gap:6px}
+input,select,textarea{font:inherit;padding:13px 14px;border:1px solid var(--line);border-radius:12px;background:#1b1530;color:var(--ink)}
+.rev .grid>div{border:1px solid var(--line);border-radius:20px;padding:24px;background:var(--card)}
+.rev .stars{color:var(--gold);margin-bottom:8px}
+.rev small{color:var(--muted);display:block;margin-top:10px}
+.rev .grid{grid-template-columns:repeat(2,1fr)}.rev .grid>div p{font-size:16px;line-height:1.65}.rev .grid>div b{display:block;margin-top:14px;color:var(--gold)}.rev .grid>div.wide{grid-column:1/-1}.rev .note{color:var(--muted);font-size:14px;margin-top:18px}@media(max-width:860px){.rev .grid{grid-template-columns:1fr}}
+.faq details{border-bottom:1px solid var(--line);padding:18px 0}
+.faq summary{font-weight:700;cursor:pointer}
+.faq p{color:var(--muted);margin-top:8px}
+footer{background:#0d0a17;color:var(--muted);padding:32px 0;font-size:14px}
+footer b{color:var(--ink)}footer a{color:var(--gold)}footer small{opacity:.7}
+@media(max-width:860px){.hero .w,.book,.about{grid-template-columns:1fr}.grid,.st{grid-template-columns:1fr}.cards{height:330px}.tc{width:140px;height:240px}.tc svg{width:100px;height:180px}}
+.ph{max-width:420px;width:100%;margin:0 auto;border-radius:220px 220px 24px 24px;overflow:hidden;border:1.5px solid var(--gold);box-shadow:0 40px 80px -30px rgba(0,0,0,.8);aspect-ratio:2/3}
+.ph img,.ava img,.gal img{width:100%;height:100%;object-fit:cover;display:block}
+.ava{overflow:hidden}
+.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.gal img{aspect-ratio:4/5;border-radius:24px;border:1px solid var(--line);height:auto;box-shadow:0 30px 60px -30px rgba(0,0,0,.8)}
+.edu{display:grid;grid-template-columns:1.1fr .9fr;gap:32px;align-items:center}
+.advh{font-family:'Playfair Display',serif;font-size:28px;margin:48px 0 18px;color:var(--ink)}
+.adv{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.adv .a{background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:20px;padding:22px 24px}
+.adv .a i{font-style:normal;font-size:26px;display:block;margin-bottom:8px}
+.adv .a b{display:block;font-size:18px;color:var(--gold);margin-bottom:8px}
+.adv .a p{color:var(--muted);font-size:15.5px;line-height:1.6}
+@media(max-width:860px){.adv{grid-template-columns:1fr}}
+.eduph{width:100%;max-width:480px;aspect-ratio:960/1074;object-fit:cover;border-radius:24px;border:1px solid var(--line);margin-top:22px;display:block}
+.edu .s ul{list-style:none;display:grid;gap:8px;color:var(--muted);margin:10px 0 18px}
+.edu .s li:before{content:"✦ ";color:var(--gold)}
+@media(max-width:860px){.edu{grid-template-columns:1fr}.gal{grid-template-columns:repeat(2,1fr);gap:12px}}
+</style>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">(function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};m[i].l=1*new Date();for(var j=0;j<document.scripts.length;j++){if(document.scripts[j].src===r){return;}}k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})(window,document,'script','https://mc.yandex.ru/metrika/tag.js?id=114105889','ym');ym(114105889,'init',{ssr:true,webvisor:true,clickmap:true,accurateTrackBounce:true,trackLinks:true});</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/114105889" style="position:absolute;left:-9999px;" alt=""></div></noscript>
+<!-- /Yandex.Metrika counter -->
+</head>
+<body>
+<header class="top"><div class="w">
+  <div class="logo"><i>🔮</i>Таро-Зазеркалье</div>
+  <a class="btn btn-gold" href="https://t.me/natalia_vakutina" target="_blank" rel="noopener" style="padding:10px 18px;font-size:14px">Записаться</a>
+</div></header>
+
+<section class="hero"><div class="w">
+  <div>
+    <div class="k">Наталья Вакутина · таролог и практический психолог</div>
+    <h1>Загляните в Зазеркалье — <em>получите подсказку на любой вопрос</em></h1>
+    <p>Отношения, работа, деньги, важные решения — разберём Вашу ситуацию на картах Таро бережно, честно и найдём шаги вперёд.</p>
+    <ul class="pts"><li>Диагностика по всем сферам жизни</li><li>Отношения, кризисы, важные решения</li><li>Индивидуальное обучение Таро</li><li>Конфиденциально — о Вашем вопросе знаем только мы с Вами</li></ul>
+    <div class="cta"><a class="btn btn-gold" href="https://t.me/natalia_vakutina" target="_blank" rel="noopener">Написать в Telegram</a><a class="btn btn-line" href="https://max.ru/u/f9LHodD0cOKmoZQsiLtijKBBM90M_ewSMc6NjIsdgg86In4OrRc-F_fG5PY" target="_blank" rel="noopener">Написать в MAX</a><a class="btn btn-line" href="#price">Расклады и цены</a><a class="btn btn-line" href="#edu">Обучение</a></div>
+  </div>
+  <div class="ph"><img src="hero-zerkalo.jpg" alt="Золотое зеркало с картами Таро — Таро-Зазеркалье"></div>
+</div></section>
+
+<section id="about"><div class="w">
+  <div class="about">
+  <div class="ava"><img src="about.jpg" alt="Наталья Вакутина"></div>
+  <div>
+    <div class="k">Обо мне</div>
+    <h2>Наталья Вакутина — таролог и практический психолог</h2>
+    <p>Уже семь лет я работаю с Таро и помогаю людям разобраться в отношениях, найти выход из сложных ситуаций и принять решение, когда непонятно — продолжать или отпустить.</p>
+    <p>Я работаю с Таро как с инструментом самопознания. Не «гадание о судьбе», а разговор, который помогает увидеть ситуацию с неожиданной стороны и услышать себя.</p>
+    <p>Многие клиенты приходят ко мне снова и снова — и это для меня лучшая оценка. «У меня Таро в кармане — я всегда на связи с Вами!»</p>
+    <div class="stats"><div><strong>7 лет</strong>практики Таро</div><div><strong>Диплом</strong>практический психолог</div><div><strong>Постоянные</strong>клиенты</div></div>
+  </div>
+  </div>
+  <h3 class="advh">Мои преимущества</h3>
+  <div class="adv">
+    <div class="a"><i>👣</i><b>Индивидуальный подход</b><p>Каждый расклад создаётся с учётом Ваших личных переживаний, Вашего жизненного опыта и вопросов. Именно это влияет на точность и эффективность прогнозов и предсказаний Таро.</p></div>
+    <div class="a"><i>👁</i><b>Профессионализм</b><p>За семь лет работы с Таро мне удалось помочь многим людям: они смогли разобраться в своей жизни и в себе, определиться во многих сложных ситуациях, обрести ясность и осознанность в отношении к себе и окружающим.</p></div>
+    <div class="a"><i>💝</i><b>Забота о Ваших личных данных</b><p>Моими приоритетами всегда были и будут Ваше доверие и конфиденциальность. Я хочу, чтобы Вы чувствовали себя спокойно и уверенно — и на сеансах, и после них.</p></div>
+    <div class="a"><i>💎</i><b>Эксклюзивный подход</b><p>Точности оценок и глубокому проникновению в каждую ситуацию способствуют мой личный жизненный опыт и полученные знания: моя специальность — практический психолог, диплом. Психология и Таро — не враги: они работают в союзе и дают целостное видение и надёжный результат.</p></div>
+  </div>
+</div></section>
+
+<section id="otzyvy" class="rev"><div class="w">
+  <div class="k">Отзывы</div>
+  <h2>Что говорят клиенты</h2>
+  <div class="grid">
+    <div class="wide"><p>Дорогая, Наталья!<br>Вы мне дали внутреннюю опору в самый тяжелый для меня период - после смерти моего мужа!<br><br>В один миг рухнула вся моя безмятежно- счастливая размеренная жизнь, где я была "за-мужем" и вдруг - "одна"!!!<br>Осталась куча незавершенных дел, которых мы с мужем разметили и растянули по времени ...<br>Мы тогда находились в стадии переезда из одного конца света в другой - из северного Норильска в Санкт-Петербург.<br>Планировали этот переезд вдвоём с мужем, а пришлось - одной...<br>Летом 24 года он стал моим Ангелом-Хранителем...<br><br>Благодарю Вселенную - на просторах виртуальной сети я встретила Вас, Наталья!<br>Вы нашли для меня ценные слова поддержки, наполнили мою душу теплом, помогли не погрязнуть в утомительных воспоминаниях и не погаснуть в депрессии.<br>Потом у нас были расклады на мои сложные задачи.<br>Я доверилась полученной информации и сейчас могу с гордостью произнести - я выдержала этот этап и с достоинством завершила все дела!<br>Вы помогли мне обрести утраченный жизненный баланс!<br>Я Вам благодарна всей душой!<br><br>Желаю Вам успехов, процветания и много благодарных клиентов!<br>Буду рада дальнейшему нашему общению!<br>С уважением и почтением, Ирина К.</p></div>
+    <div><p>Наталья благодарю вас за вашу помощь в моём запросе. Вы тактично и аккуратно вели нашу сессию в первую очередь, как психолог. Мне это было важно, почти с первых минут я полностью расслабилась и доверила вам свою историю.<br>После завершения нашей встречи, ушла тревога, стало спокойно на душе, появилась надежда, да и карты всё об этом сказали. Таро это чудо, ну, как у них это получается😁👍, как они всё про нас знаю? Всё в точку😉<br>Благодарю Вас Наталья за вашу экспертность 🙏<br>Благополучия Вам❤️</p><b>Наталья</b></div>
+    <div><p>Наташенька, благодарю тебя за сегодняшний расклад🙏 ты моя личная, крёстная фея❤️<br>я безумна от того прогноза, который ты мне на пророчила сегодня🫶<br>Спасибо тебе большое🙏<br>люблю тебя ❤️</p><b>Светлана</b></div>
+    <div><p>Наталья, спасибо вам! Я обращаюсь к вам не первый раз и каждый раз ухожу с ясной головой. Вы очень приятный, тёплый человек и при этом умеете буквально «поставить мозг на место», когда одолевают сомнения. Спокойно, бережно и по делу — видно, что вы не только таролог, но и настоящий психолог. Рекомендую от души 💛</p><b>Татьяна К.</b></div>
+    <div><p>Супер👍, ваши расклады Наталья облегчали мне жизнь. Всё встало на свои места, всё понятно, почему так действуют люди. Пришло понимание и осознание 😁. Благодарю вас за ваш творческий подход.</p><b>Наталья</b></div>
+    <div class="wide"><p>у вас очень легкая и верная рука! сколько раз убеждалась!</p><b>Лена С.</b></div>
+  </div>
+  <p class="note">Отзывы из Telegram-канала и личных сообщений — без изменений.</p>
+</div></section>
+
+<section id="price"><div class="w">
+  <h2>Расклады</h2>
+  <div class="grid">
+    <div class="s"><div class="ic">🔮</div><h3>Диагностика по всем сферам жизни</h3><p>Отношения, работа и деньги, здоровье, самореализация — целостный взгляд на Вашу ситуацию и ближайшие перспективы.</p><div class="pr">3 000 ₽</div></div>
+    <div class="s"><div class="ic">💗</div><h3>Сложные отношения</h3><p>Причины кризиса, что Вас объединяет и что мешает, ближайшие и дальние перспективы пары.</p><div class="pr">2 000 ₽</div></div>
+    <div class="s"><div class="ic">✨</div><h3>Итоговый расклад года</h3><p>Планы на новый год, как преодолеть трудности, где поддержка и новые возможности.</p><div class="pr">2 000 ₽</div></div>
+    <div class="s"><div class="ic">🕯</div><h3>Святочные гадания</h3><p>Особое время для вопросов о будущем — запись открывается перед Святками.</p><div class="pr">2 500 ₽</div></div>
+    <div class="s"><div class="ic">🪞</div><h3>Личная консультация</h3><p>Подробный разбор Вашей ситуации: чувства, мотивы, развитие событий.</p><div class="pr">2 000 ₽</div></div>
+    <div class="s"><div class="ic">💬</div><h3>Есть вопрос?</h3><p>Не знаете, какой расклад выбрать, — напишите, подскажу.</p><div class="pr"><a href="https://t.me/natalia_vakutina" target="_blank" rel="noopener">@natalia_vakutina →</a></div></div>
+  </div>
+  <p class="note">⏳ Одна тема — 45 минут. Пожалуйста, сформулируйте вопрос заранее — так разбор будет точнее и глубже.</p>
+</div></section>
+
+<section class="steps"><div class="w">
+  <h2>Как проходит расклад</h2>
+  <div class="st">
+    <div><b>1</b><h3>Вы пишете мне</h3><p>В Telegram или MAX — коротко о ситуации и какой расклад интересен. Сформулируйте вопрос заранее.</p></div>
+    <div><b>2</b><h3>Договариваемся о времени</h3><p>Выбираем удобное время, когда мы можем созвониться.</p></div>
+    <div><b>3</b><h3>Разбираем ситуацию</h3><p>Одна тема — 45 минут: что происходит, куда ведёт и какие шаги помогут.</p></div>
+  </div>
+</div></section>
+
+
+<section id="edu" class="steps"><div class="w edu">
+  <div>
+    <div class="k">Для тех, кто хочет читать карты сам</div>
+    <h2>Индивидуальное обучение Таро</h2>
+    <p style="color:var(--muted);font-size:17px">Учу работать с картами лично, один на один — в Вашем темпе, с разбором реальных раскладов. Подойдёт и с нуля, и тем, кто уже пробовал, но «не складывается».</p>
+  </div>
+  <div class="s">
+    <h3>Что Вы получите</h3>
+    <ul><li>Значения карт без зубрёжки</li><li>Основные расклады и как их трактовать</li><li>Практика на своих вопросах и вопросах близких</li><li>Поддержка в Telegram во время обучения</li></ul>
+    <div class="pr" style="margin-bottom:14px">формат и стоимость — при записи</div>
+    <a class="btn btn-gold" href="https://t.me/natalia_vakutina" target="_blank" rel="noopener">Узнать об обучении</a>
+  </div>
+</div></section>
+
+<section><div class="w">
+  <h2>Атмосфера Зазеркалья</h2>
+  <div class="gal"><img src="p1.jpg" alt="Наталья Вакутина с картами Таро" loading="lazy"><img src="zz1.jpg" alt="Карты Таро и магический шар" loading="lazy"><img src="p2-v2.jpg" alt="Наталья Вакутина" loading="lazy"><img src="zz2.jpg" alt="Луна над зеркальной гладью" loading="lazy"><img src="p3.jpg" alt="Наталья Вакутина" loading="lazy"><img src="zz3.jpg" alt="Дверь в Зазеркалье" loading="lazy"></div>
+</div></section>
+
+<section id="book" class="steps"><div class="w book">
+  <div>
+    <h2>Записаться на расклад</h2>
+    <p style="color:var(--muted);font-size:18px">Напишите в Telegram или MAX — отвечу и подберу удобное время. В канале «Таро-Зазеркалье» — разборы ситуаций и акции.</p>
+  </div>
+  <div style="display:grid;gap:14px;align-content:start">
+    <a class="btn btn-gold" href="https://t.me/natalia_vakutina" target="_blank" rel="noopener">✈ Написать в Telegram</a>
+    <a class="btn btn-line" href="https://t.me/zazerkalie_vakutina" target="_blank" rel="noopener">🔮 Канал «Таро-Зазеркалье»</a>
+    <a class="btn btn-line" href="https://max.ru/u/f9LHodD0cOKmoZQsiLtijKBBM90M_ewSMc6NjIsdgg86In4OrRc-F_fG5PY" target="_blank" rel="noopener">💬 Написать в MAX</a>
+    <a class="btn btn-line" href="https://www.instagram.com/tarolog_zazerkalie/" target="_blank" rel="noopener">📷 Instagram* @tarolog_zazerkalie</a>
+    <div style="text-align:center;color:var(--muted);font-size:15px">Телефон для записи: <b style="color:var(--ink);user-select:all">+7 931 339-03-85</b></div>
+  </div>
+</div></section>
+
+<section class="faq"><div class="w">
+  <h2>Частые вопросы</h2>
+  <details><summary>Сколько длится консультация?</summary><p>Одна тема — 45 минут. Чтобы время прошло с максимальной пользой, сформулируйте вопрос заранее.</p></details>
+  <details><summary>Нужно ли встречаться лично?</summary><p>Нет, консультации проходят только онлайн.</p></details>
+  <details><summary>Можно ли научиться Таро с нуля?</summary><p>Да. Обучение индивидуальное: начинаем с основ и идём в Вашем темпе, на реальных раскладах.</p></details>
+  <details><summary>Как оплатить?</summary><p>Форма оплаты — онлайн.</p></details>
+  <details><summary>Таро точно предскажет будущее?</summary><p>Таро — инструмент, который помогает посмотреть на ситуацию с разных сторон. Решения всегда остаются за Вами.</p></details>
+  <details><summary>Это конфиденциально?</summary><p>Да. Ваша ситуация и расклад остаются только между нами.</p></details>
+</div></section>
+
+<footer><div class="w"><b>Таро-Зазеркалье с Натальей Вакутиной</b> · Самозанятая Белоусова Н. Ю., ИНН 781412313389 · Тел.: <span style="white-space:nowrap">+7 931 339-03-85</span> · <a href="https://t.me/natalia_vakutina" target="_blank" rel="noopener">Telegram</a> · <a href="https://max.ru/u/f9LHodD0cOKmoZQsiLtijKBBM90M_ewSMc6NjIsdgg86In4OrRc-F_fG5PY" target="_blank" rel="noopener">MAX</a> · <a href="https://www.instagram.com/tarolog_zazerkalie/" target="_blank" rel="noopener">Instagram*</a><br>Консультации носят информационно-развлекательный характер, 18+. <a href="politika/">Политика конфиденциальности</a>. Демо-версия сайта.<br><small>* Instagram принадлежит компании Meta, признанной экстремистской организацией и запрещённой в РФ.</small></div></footer>
+<!-- cookie-notice -->
+<div id="ck" style="display:none;position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));z-index:9999;max-width:560px;margin:0 auto;background:#1d1d1b;color:#fff;border-radius:14px;padding:12px 14px;font:14px/1.45 system-ui,-apple-system,'Segoe UI',sans-serif;box-shadow:0 8px 28px rgba(0,0,0,.25);align-items:center;gap:12px">
+<span style="flex:1">Сайт использует cookies и Яндекс Метрику для статистики посещений. <a href="politika/" style="color:#ffd84d">Подробнее</a></span>
+<button type="button" onclick="try{localStorage.setItem('ck','1')}catch(e){};document.getElementById('ck').style.display='none'" style="font:inherit;font-weight:700;border:0;border-radius:10px;padding:8px 14px;background:#ffd84d;color:#1d1d1b;cursor:pointer">Понятно</button>
+</div>
+<script>try{if(window.self===window.top&&!localStorage.getItem('ck'))document.getElementById('ck').style.display='flex'}catch(e){if(window.self===window.top)document.getElementById('ck').style.display='flex'}</script>
+<!-- /cookie-notice -->
+</body>
+</html>
