@@ -223,5 +223,8 @@ footer b{color:var(--ink)}footer a{color:var(--gold)}footer small{opacity:.7}
 </div>
 <script>try{if(window.self===window.top&&!localStorage.getItem('ck'))document.getElementById('ck').style.display='flex'}catch(e){if(window.self===window.top)document.getElementById('ck').style.display='flex'}</script>
 <!-- /cookie-notice -->
+<script>document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a||typeof ym!=='function')return;var h=a.href,g=null;
+if(h.indexOf('t.me/natalia_vakutina')>-1)g='telegram';else if(h.indexOf('max.ru/u/')>-1)g='max';else if(h.indexOf('t.me/zazerkalie_vakutina')>-1)g='tg_channel';else if(h.indexOf('instagram.com')>-1)g='instagram';
+if(g){ym(114763786,'reachGoal',g);if(g==='telegram'||g==='max')ym(114763786,'reachGoal','zapis');}},true);</script>
 </body>
 </html>
